@@ -2,7 +2,7 @@ spring:
   application:
     name: land-admin
   datasource:
-    url: jdbc:p6spy:mysql://192.168.50.137:3306/tank_cloud?autoReconnect=true&useServerPreparedStmts=false&rewriteBatchedStatements=true&characterEncoding=UTF-8&useSSL=false&allowMultiQueries=true&serverTimezone=Asia/Shanghai
+    url: jdbc:mysql://192.168.50.137:3306/tank_cloud?autoReconnect=true&useServerPreparedStmts=false&rewriteBatchedStatements=true&characterEncoding=UTF-8&useSSL=false&allowMultiQueries=true&serverTimezone=Asia/Shanghai
     username: tank_db
     password: 123456&Qw
     driver-class-name: com.mysql.cj.jdbc.Driver
