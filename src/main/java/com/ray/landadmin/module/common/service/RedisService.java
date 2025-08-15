@@ -1,7 +1,6 @@
-package com.ray.landadmin.service;
+package com.ray.landadmin.module.common.service;
 
 import jakarta.annotation.Resource;
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.data.redis.core.*;
 import org.springframework.stereotype.Service;
 
