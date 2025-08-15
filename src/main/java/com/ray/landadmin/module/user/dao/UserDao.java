@@ -1,8 +1,12 @@
 package com.ray.landadmin.module.user.dao;
 
 import com.baomidou.mybatisplus.core.mapper.BaseMapper;
-import com.ray.landadmin.module.user.entity.UserEntity;
+import com.baomidou.mybatisplus.extension.plugins.pagination.Page;
+import com.ray.landadmin.module.user.domain.UserEntity;
+import com.ray.landadmin.module.user.domain.UserReq;
+import com.ray.landadmin.module.user.domain.UserResp;
 import org.apache.ibatis.annotations.Mapper;
+import org.apache.ibatis.annotations.Param;
 
 import java.util.List;
 
@@ -14,5 +18,5 @@ import java.util.List;
  */
 @Mapper
 public interface UserDao extends BaseMapper<UserEntity> {
-    List<UserEntity> selectUser();
+    List<UserResp> selectUser(Page<UserResp> page, @Param("params") UserReq req);
 }

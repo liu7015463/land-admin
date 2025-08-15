@@ -1,4 +1,4 @@
-package com.ray.landadmin.module.auth.entity;
+package com.ray.landadmin.module.auth.domain;
 
 import com.baomidou.mybatisplus.annotation.*;
 import lombok.Data;

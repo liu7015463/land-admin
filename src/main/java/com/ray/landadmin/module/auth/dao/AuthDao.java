@@ -1,7 +1,7 @@
 package com.ray.landadmin.module.auth.dao;
 
 import com.baomidou.mybatisplus.core.mapper.BaseMapper;
-import com.ray.landadmin.module.auth.entity.RbacPermissionEntity;
+import com.ray.landadmin.module.auth.domain.RbacPermissionEntity;
 import org.apache.ibatis.annotations.Mapper;
 
 /**

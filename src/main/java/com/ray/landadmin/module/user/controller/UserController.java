@@ -1,12 +1,14 @@
 package com.ray.landadmin.module.user.controller;
 
-import com.ray.landadmin.module.user.entity.UserEntity;
+import com.ray.landadmin.module.common.domain.PageResp;
+import com.ray.landadmin.module.common.domain.ResponseDto;
+import com.ray.landadmin.module.user.domain.UserReq;
+import com.ray.landadmin.module.user.domain.UserResp;
 import com.ray.landadmin.module.user.service.UserService;
 import jakarta.annotation.Resource;
+import jakarta.validation.Valid;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RestController;
-
-import java.util.List;
 
 /**
  *
@@ -21,7 +23,7 @@ public class UserController {
     private UserService userService;
 
     @GetMapping("/users")
-    public List<UserEntity> selectUser() {
-        return userService.selectUser();
+    public ResponseDto<PageResp<UserResp>> selectUser(@Valid UserReq req) {
+        return userService.selectUser(req);
     }
 }
