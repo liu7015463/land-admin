@@ -2,9 +2,9 @@ spring:
   application:
     name: land-admin
   datasource:
-    url: jdbc:mysql://192.168.50.137:3306/tank_cloud?autoReconnect=true&useServerPreparedStmts=false&rewriteBatchedStatements=true&characterEncoding=UTF-8&useSSL=false&allowMultiQueries=true&serverTimezone=Asia/Shanghai
-    username: tank_db
-    password: 123456&Qw
+    url: jdbc:mysql://192.168.50.26:3306/3r?autoReconnect=true&useServerPreparedStmts=false&rewriteBatchedStatements=true&characterEncoding=UTF-8&useSSL=false&allowMultiQueries=true&serverTimezone=Asia/Shanghai
+    username: 3r
+    password: 12345678
     driver-class-name: com.mysql.cj.jdbc.Driver
     # Druid datasource
     type: com.alibaba.druid.pool.DruidDataSource
@@ -62,3 +62,10 @@ spring:
           min-idle: 1
           max-idle: 3
           max-wait: 10000ms
+mybatis-plus:
+  mapper-locations: classpath*:mapper/**/*.xml
+  configuration:
+    cache-enabled: true
+    use-generated-keys: true
+    default-executor-type: reuse
+    use-actual-param-name: true
